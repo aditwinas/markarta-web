@@ -1,19 +1,19 @@
 {
   "reportBasis": {
     "label": "Basis report yang dipakai sekarang",
-    "monthlyCurrent": "1 Desember 2026 - 4 Desember 2026",
-    "monthlyPrevious": "1 November 2026 - 4 November 2026",
-    "dailyCurrent": "4 Desember 2026",
-    "dailyPrevious": "3 Desember 2026",
-    "updatedAt": "5 Desember 2026, 09.25 WIB"
+    "monthlyCurrent": "1 Desember 2026 - 5 Desember 2026",
+    "monthlyPrevious": "1 November 2026 - 5 November 2026",
+    "dailyCurrent": "5 Desember 2026",
+    "dailyPrevious": "4 Desember 2026",
+    "updatedAt": "6 Desember 2026, 08.40 WIB"
   },
   "portfolioSummary": {
     "activeBrands": 2,
     "trackedBrands": 6,
-    "monthlyRevenue": 1197564109,
-    "monthlyChangePct": -22.15832342999171,
-    "dailyRevenue": 74548900,
-    "dailyChangePct": 0.3758852984131584
+    "monthlyRevenue": 1204954859,
+    "monthlyChangePct": -26.693988879068808,
+    "dailyRevenue": 74352400,
+    "dailyChangePct": 1.9991727564792043
   },
   "brandReports": [
     {
@@ -198,7 +198,7 @@
       ],
       "notes": [
         "Basis data fallback yang masih ditampilkan: 10 Agustus 2026 vs 9 Agustus 2026.",
-        "Refresh otomatis gagal pada 5 Desember 2026, 09.25 WIB; dashboard mempertahankan snapshot terakhir yang valid untuk Sebelas Coffee.",
+        "Refresh otomatis gagal pada 6 Desember 2026, 08.40 WIB; dashboard mempertahankan snapshot terakhir yang valid untuk Sebelas Coffee.",
         "Omset memakai endpoint multi-outlet summary sebagai source of truth.",
         "Ranking produk masih memakai snapshot SKU terakhir yang terverifikasi karena endpoint SKU lintas outlet belum konsisten untuk automation headless.",
         "Jika token Olsera kedaluwarsa, refresh berikutnya akan mempertahankan snapshot terakhir sampai sesi diperbarui."
@@ -333,7 +333,7 @@
       ],
       "notes": [
         "Basis data fallback yang masih ditampilkan: 24 November 2026 vs 23 November 2026.",
-        "Refresh otomatis gagal pada 5 Desember 2026, 09.25 WIB; dashboard mempertahankan snapshot terakhir yang valid untuk Snapobox.",
+        "Refresh otomatis gagal pada 6 Desember 2026, 08.40 WIB; dashboard mempertahankan snapshot terakhir yang valid untuk Snapobox.",
         "Snapobox belum punya dimensi produk yang stabil di dashboard saat ini, jadi fokus utama dashboard adalah performa kiosk.",
         "Masalah frame popularity bulanan tetap perlu dibereskan oleh developer Snapobox karena API publik masih memakai lifetime count.",
         "Semua angka gross income dihitung dari transaksi sukses pada export range yang sama."
@@ -348,27 +348,27 @@
       "summaryCards": [
         {
           "label": "Omset MTD",
-          "value": "Rp20.260.000",
+          "value": "Rp27.580.000",
           "note": "Balcos Compound + Plemburan",
-          "changePct": -31.81894665993606
+          "changePct": -25.09505703422053
         },
         {
           "label": "Appointment MTD",
-          "value": "142",
+          "value": "195",
           "note": "Total booking bulan berjalan",
-          "changePct": -33.0188679245283
+          "changePct": -24.71042471042471
         },
         {
           "label": "Omset Harian",
-          "value": "Rp4.700.000",
-          "note": "4 Desember 2026 vs 3 Desember 2026",
-          "changePct": 23.35958005249344
+          "value": "Rp7.320.000",
+          "note": "5 Desember 2026 vs 4 Desember 2026",
+          "changePct": 55.74468085106383
         },
         {
           "label": "Appointment Harian",
-          "value": "37",
-          "note": "4 Desember 2026 vs 3 Desember 2026",
-          "changePct": 27.586206896551722
+          "value": "53",
+          "note": "5 Desember 2026 vs 4 Desember 2026",
+          "changePct": 43.24324324324324
         }
       ],
       "table": {
@@ -396,31 +396,31 @@
           },
           {
             "key": "daily",
-            "label": "4 Des",
+            "label": "5 Des",
             "align": "right"
           },
           {
             "key": "dailyChange",
-            "label": "Vs 3 Des",
+            "label": "Vs 4 Des",
             "align": "right"
           }
         ],
         "rows": [
           {
             "outlet": "Balcos Compound",
-            "mtd": "Rp11.200.000",
-            "mtdChange": "-33%",
-            "appointments": "75",
-            "daily": "Rp2.425.000",
-            "dailyChange": "+20,3%"
+            "mtd": "Rp14.985.000",
+            "mtdChange": "-27%",
+            "appointments": "101",
+            "daily": "Rp3.785.000",
+            "dailyChange": "+56,1%"
           },
           {
             "outlet": "Plemburan",
-            "mtd": "Rp9.060.000",
-            "mtdChange": "-30%",
-            "appointments": "67",
-            "daily": "Rp2.275.000",
-            "dailyChange": "+26,7%"
+            "mtd": "Rp12.595.000",
+            "mtdChange": "-23%",
+            "appointments": "94",
+            "daily": "Rp3.535.000",
+            "dailyChange": "+55,4%"
           }
         ]
       },
@@ -583,7 +583,7 @@
       ],
       "notes": [
         "Basis data fallback yang masih ditampilkan: 22 Oktober 2026 vs 21 Oktober 2026.",
-        "Refresh otomatis gagal pada 5 Desember 2026, 09.25 WIB; dashboard mempertahankan snapshot terakhir yang valid untuk Snap O' Snap.",
+        "Refresh otomatis gagal pada 6 Desember 2026, 08.40 WIB; dashboard mempertahankan snapshot terakhir yang valid untuk Snap O' Snap.",
         "Spreadsheet dibaca read-only, tidak ada perubahan ke file sumber.",
         "Header dan sheet name dibaca langsung dari tab overview masing-masing cabang agar automation tidak bergantung pada klik browser."
       ]
@@ -597,19 +597,19 @@
       "summaryCards": [
         {
           "label": "Omset MTD",
-          "value": "Rp56.728.285",
-          "note": "TOTAL DAILY REVENUE 1 Desember 2026 - 4 Desember 2026",
-          "changePct": -84.3047344665641
+          "value": "Rp56.799.035",
+          "note": "TOTAL DAILY REVENUE 1 Desember 2026 - 5 Desember 2026",
+          "changePct": -87.6416904265007
         },
         {
           "label": "Omset Harian",
-          "value": "Rp2.816.500",
-          "note": "4 Desember 2026 vs 3 Desember 2026",
-          "changePct": -44.56941664550996
+          "value": "Rp0",
+          "note": "5 Desember 2026 vs 4 Desember 2026",
+          "changePct": -100
         },
         {
           "label": "Hari Terkuat MTD",
-          "value": "Rp48.111.195",
+          "value": "Rp48.181.945",
           "note": "1 Desember 2026"
         },
         {
@@ -639,6 +639,11 @@
         ],
         "rows": [
           {
+            "date": "5 Desember 2026",
+            "revenue": "Rp0",
+            "change": "-100,0%"
+          },
+          {
             "date": "4 Desember 2026",
             "revenue": "Rp2.816.500",
             "change": "-44,6%"
@@ -655,8 +660,8 @@
           },
           {
             "date": "1 Desember 2026",
-            "revenue": "Rp48.111.195",
-            "change": "+1.413,5%"
+            "revenue": "Rp48.181.945",
+            "change": "+898,8%"
           }
         ]
       },
